@@ -1,0 +1,59 @@
+Test Queries & Expectations:
+1. "ACM"
+   - Verify that pages related to the ACM organization or conferences are retrieved.
+2. “Research”
+   - Expect research programs in computer science and information.
+3. “Student”
+   - Expect student related content like student profiles, groups, etc.
+4. “News”
+   - Expect news in CS and Information
+5. “Cybersecurity”
+   - Expect cybersecurity-related content, research, or articles.
+6. “CS 122”
+   - Expect course content related to CS 122
+7. "cristina lopes"
+   - Expect pages that mention the person, with proper ranking.
+8. "machine learning"
+   - Expect pages discussing machine learning topics.
+9. “Iftekhar Ahmed”
+   - Expect pages that mention the person, with proper ranking.
+10. “Computer Science”
+   - Expect CS-related content.
+11. "Artificial Intelligence"
+   - Expect AI-related content, research, or articles.
+12. "Software Development"
+   - Expect software engineering-related content, research, or articles.
+13. “game design”
+   - Expect game design programs and projects.
+14. “software testing”
+   - Expect testing technologies, news, and related contents.
+15. “Joshua Garcia”
+   - Expect pages that mention the person, with proper ranking.
+16. “Information & Computer Science”
+   - Expect content related to Information & Computer Science.
+17. “upcoming course schedule”
+   - Expect the upcoming schedule for the courses
+18. "master of software engineering"
+   - Check for results on graduate programs or software engineering masters.
+19. “Computer Science student group”
+   - Expect student groups in CS
+20. “Ph.D. programs in UC Irvine”
+   - Expect PhD programs in UC Irvine.
+
+Evaluation:
+During the testing and improvement of our search engine, we identified several issues and implemented corresponding improvements to meet the requirements.
+The first 10 test queries consistently performed well, accurately returning the expected results in every test. However, the last 10 test queries, compared to the first set, showed significantly lower precision.
+Some queries initially yielded less relevant results, so we adjusted the ranking parameters in search.py to enhance performance.
+In the initial testing phase, we noticed that some identical or nearly identical webpages appeared simultaneously. To prevent this issue, we added a deduplication mechanism during the indexing stage.
+As the number of tokens increased from 2 to 5, search performance declined. To improve accuracy, we implemented n-gram indexing and incorporated anchor text indexing. Additionally, we recorded word positions during indexing, enabling more precise retrieval and better phrase matching. These enhancements significantly refined search results.
+During testing, we found that some webpages with little useful information often ranked higher than those with high-quality content. To resolve this, we implemented HITS and PageRank in our index calculations and incorporated them into the ranking algorithm during search. This significantly reduced the appearance of low-quality pages while improving the ranking of authoritative and high-quality content.
+
+
+Extra Credit
+We have included the following extra credit options:
+Detect and eliminate duplicate pages.
+Add HITS and Page Rank to ranking.
+Implement n-gram indexing and use it in retrieval.
+Enhance the index with word positions and use them for retrieval.
+Index anchor words for the target pages.
+Implement a Web GUI interface instead of using the console.
